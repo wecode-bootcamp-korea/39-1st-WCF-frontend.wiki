@@ -13,6 +13,9 @@ SSF SHOP을 모티브로한 의류 소개 사이트
 [Weekly Sprint](https://trello.com/b/1gVZ7fLi/wcf-project) <br />
 [GitBook](https://app.gitbook.com/invite/TrPu4aaNiM1bknArdCkO/UgdypoLMCugFRoQwknBZ) <br />
 [Postman](https://documenter.getpostman.com/view/18295633/2s8YYJr3Rd#6297ab26-b93c-46ff-bce0-d9e681c181f3) <br />
+- Notion과 Trello를 사용하여 scrum, sprint 진행
+- GitBook과 Postman을 활용하여 API 및 mockdata형식 공유
+<br />
 <br />
 
 ## ✔️ 개발규칙
